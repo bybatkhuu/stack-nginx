@@ -15,7 +15,7 @@ services:
     network_mode: host
     tty: true
   nginx:
-    image: bybatkhuu/nginx:3.6.1-261120
+    image: bybatkhuu/nginx:3.7.1-261203
     depends_on:
       - certbot
     restart: always
