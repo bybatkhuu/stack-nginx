@@ -1,6 +1,6 @@
 services:
   certbot:
-    image: bybatkhuu/certbot:3.2.1-261121
+    image: bybatkhuu/certbot:3.2.2-261207
     restart: always
     environment:
       TERM: ${TERM:-xterm}
